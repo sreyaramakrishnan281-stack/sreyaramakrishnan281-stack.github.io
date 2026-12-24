@@ -3,114 +3,275 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Sreya R | Professional Portfolio</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 25px;
+    }
+
     body {
-      font-family: Arial, sans-serif;
       margin: 0;
+      font-family: Arial, sans-serif;
       background: #f4f6fb;
       color: #263238;
       line-height: 1.7;
     }
+
     header {
       background: #172554;
       color: white;
       text-align: center;
-      padding: 65px 20px;
+      padding: 55px 20px;
     }
-    header h1 { font-size: 38px; }
-    nav { margin-top: 20px; }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
     nav a {
       color: white;
-      margin: 10px;
       text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
     }
+
+    nav a:hover {
+      background: #3b82f6;
+    }
+
     section {
       background: white;
-      max-width: 850px;
+      max-width: 900px;
       margin: 25px auto;
-      padding: 25px;
+      padding: 30px;
       border-radius: 12px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+      scroll-margin-top: 20px;
     }
-    h2 { color: #1d4ed8; }
-    footer {
-      text-align: center;
-      padding: 25px;
+
+    h2 {
+      color: #1d4ed8;
+      margin-top: 0;
+    }
+
+    .skill {
+      display: inline-block;
+      background: #e8efff;
+      color: #172554;
+      padding: 7px 13px;
+      margin: 5px;
+      border-radius: 20px;
+    }
+
+    a {
+      color: #1d4ed8;
+    }
+
+    .contact-link {
+      display: inline-block;
+      margin: 5px 10px 5px 0;
+      padding: 10px 16px;
       background: #172554;
       color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .contact-link:hover {
+      background: #3b82f6;
+    }
+
+    footer {
+      background: #172554;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 32px;
+      }
+
+      section {
+        margin: 15px;
+        padding: 22px;
+      }
+
+      nav {
+        gap: 5px;
+      }
+
+      nav a {
+        padding: 8px;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<header>
-  <h1>Sreya R</h1>
-  <p>BCA Graduate | MCA Student | Medical Recorder</p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <header>
+    <h1>Sreya R</h1>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    I am a Bachelor of Computer Applications graduate
-    currently pursuing my Master of Computer Applications.
-    I have professional experience as a Medical Recorder
-    and an interest in technology, administration and
-    information management.
-  </p>
-</section>
+    <p>BCA Graduate | MCA Student | Medical Recorder</p>
 
-<section id="education">
-  <h2>Education</h2>
-  <p><strong>Bachelor of Computer Applications (BCA)</strong><br>
-  Yuvakshetra Institute of Management Studies</p>
-  <p><strong>Master of Computer Applications (MCA)</strong><br>
-  Currently Pursuing</p>
-</section>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<section id="experience">
-  <h2>Work Experience</h2>
-  <p><strong>Medical Recorder – TheApexQ</strong></p>
-  <p>Experience in medical record documentation,
-  information handling and computer-based systems.</p>
-</section>
+  <main>
 
-<section id="projects">
-  <h2>Academic Project</h2>
-  <p><strong>Darshana Scholarship Management System</strong></p>
-  <p>Developed as an academic project using Next.js,
-  PostgreSQL, Drizzle ORM and JWT authentication.</p>
-</section>
+    <section id="about">
+      <h2>About Me</h2>
 
-<section>
-  <h2>Skills</h2>
-  <p>HTML | Python | Java | SQL | PostgreSQL |
-  Next.js | Communication | Adaptability</p>
-</section>
+      <p>
+        I am a Bachelor of Computer Applications graduate
+        currently pursuing my Master of Computer Applications.
+        I have professional experience as a Medical Recorder
+        at TheApexQ.
+      </p>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>LinkedIn:
-    <a href="https://www.linkedin.com/in/sreya-r-2a1556">
-      View LinkedIn Profile
-    </a>
-  </p>
-  <p>GitHub:
-    <a href="https://github.com/sreyaramakrishnan281-stack">
-      View GitHub Profile
-    </a>
-  </p>
-</section>
+      <p>
+        I am interested in information technology, healthcare
+        administration, documentation and information management.
+        I am adaptable, organized and enthusiastic about learning
+        new technologies and developing my professional skills.
+      </p>
 
-<footer>
-  <p>© 2026 Sreya R | Professional Portfolio</p>
-</footer>
+      <p>
+        I am interested in international career opportunities
+        and willing to relocate to Japan.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p>Yuvakshetra Institute of Management Studies</p>
+      <p>Graduated: 2025</p>
+
+      <hr>
+
+      <h3>Master of Computer Applications (MCA)</h3>
+      <p>Currently pursuing</p>
+      <p>Expected completion: 2027</p>
+    </section>
+
+    <section id="experience">
+      <h2>Work Experience</h2>
+
+      <h3>Medical Recorder</h3>
+      <p><strong>Organization:</strong> TheApexQ</p>
+
+      <ul>
+        <li>Maintaining and updating medical records.</li>
+        <li>Handling confidential information responsibly.</li>
+        <li>Working with computer-based information systems.</li>
+        <li>Supporting accurate documentation and record management.</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Academic Project</h2>
+
+      <h3>Darshana Scholarship Management System</h3>
+
+      <p>
+        An academic project developed to support scholarship
+        application management and tracking.
+      </p>
+
+      <p><strong>Technologies:</strong></p>
+
+      <span class="skill">Next.js</span>
+      <span class="skill">PostgreSQL</span>
+      <span class="skill">Drizzle ORM</span>
+      <span class="skill">JWT</span>
+      <span class="skill">NextAuth.js</span>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+
+      <span class="skill">HTML</span>
+      <span class="skill">Python</span>
+      <span class="skill">Java</span>
+      <span class="skill">C</span>
+      <span class="skill">SQL</span>
+      <span class="skill">PostgreSQL</span>
+      <span class="skill">Next.js</span>
+      <span class="skill">OOP</span>
+      <span class="skill">DBMS</span>
+      <span class="skill">JWT</span>
+      <span class="skill">Communication</span>
+      <span class="skill">Adaptability</span>
+    </section>
+
+    <section id="languages">
+      <h2>Languages</h2>
+
+      <p>Malayalam – Fluent</p>
+      <p>English – Working proficiency</p>
+      <p>Japanese – Not yet studied</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <p>
+        I welcome opportunities to connect with employers
+        and professionals.
+      </p>
+
+      <a class="contact-link"
+         href="https://www.linkedin.com/in/sreya-r-2a1556"
+         target="_blank" rel="noopener">
+        LinkedIn Profile
+      </a>
+
+      <a class="contact-link"
+         href="https://github.com/sreyaramakrishnan281-stack"
+         target="_blank" rel="noopener">
+        GitHub Profile
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Sreya R | Professional Portfolio</p>
+    <p>Thank you for visiting my portfolio.</p>
+  </footer>
 
 </body>
 </html>
