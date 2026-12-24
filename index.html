@@ -3,18 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Sreya R | Professional Portfolio</title>
 
   <style>
-html {
-  scroll-behavior: smooth;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-section {
-  scroll-margin-top: 40px;
-  min-height: 200px;
-      scroll-padding-top: 25px;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
     body {
@@ -29,12 +27,12 @@ section {
       background: #172554;
       color: white;
       text-align: center;
-      padding: 55px 20px;
+      padding: 55px 20px 35px;
     }
 
     header h1 {
       font-size: 42px;
-      margin-bottom: 10px;
+      margin: 0 0 10px;
     }
 
     header p {
@@ -42,20 +40,25 @@ section {
     }
 
     nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 25px;
+      gap: 8px;
+      padding: 12px;
+      background: #172554;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
     }
 
     nav a {
       color: white;
       text-decoration: none;
-      padding: 10px 16px;
+      padding: 9px 14px;
       border-radius: 6px;
       font-weight: bold;
-      transition: 0.3s;
+      transition: background 0.3s;
     }
 
     nav a:hover {
@@ -65,16 +68,21 @@ section {
     section {
       background: white;
       max-width: 900px;
+      min-height: 200px;
       margin: 25px auto;
       padding: 30px;
       border-radius: 12px;
       box-shadow: 0 3px 15px rgba(0,0,0,0.05);
-      scroll-margin-top: 20px;
+      scroll-margin-top: 85px;
     }
 
     h2 {
       color: #1d4ed8;
       margin-top: 0;
+    }
+
+    h3 {
+      color: #172554;
     }
 
     .skill {
@@ -84,10 +92,6 @@ section {
       padding: 7px 13px;
       margin: 5px;
       border-radius: 20px;
-    }
-
-    a {
-      color: #1d4ed8;
     }
 
     .contact-link {
@@ -117,17 +121,19 @@ section {
         font-size: 32px;
       }
 
-      section {
-        margin: 15px;
-        padding: 22px;
-      }
-
       nav {
-        gap: 5px;
+        gap: 3px;
+        padding: 8px 4px;
       }
 
       nav a {
         padding: 8px;
+        font-size: 13px;
+      }
+
+      section {
+        margin: 15px;
+        padding: 22px;
       }
     }
   </style>
@@ -135,39 +141,38 @@ section {
 
 <body>
 
-  <header>
+  <header id="home">
     <h1>Sreya R</h1>
-
     <p>BCA Graduate | MCA Student | Medical Recorder</p>
-
-    <nav>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <p>Interested in IT, Healthcare Administration and International Opportunities</p>
   </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#languages">Languages</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
   <main>
 
     <section id="about">
       <h2>About Me</h2>
-
       <p>
         I am a Bachelor of Computer Applications graduate
         currently pursuing my Master of Computer Applications.
         I have professional experience as a Medical Recorder
         at TheApexQ.
       </p>
-
       <p>
         I am interested in information technology, healthcare
         administration, documentation and information management.
-        I am adaptable, organized and enthusiastic about learning
-        new technologies and developing my professional skills.
+        I am organized, adaptable and enthusiastic about learning
+        new technologies.
       </p>
-
       <p>
         I am interested in international career opportunities
         and willing to relocate to Japan.
@@ -176,7 +181,6 @@ section {
 
     <section id="education">
       <h2>Education</h2>
-
       <h3>Bachelor of Computer Applications (BCA)</h3>
       <p>Yuvakshetra Institute of Management Studies</p>
       <p>Graduated: 2025</p>
@@ -190,10 +194,11 @@ section {
 
     <section id="experience">
       <h2>Work Experience</h2>
-
-      <h3>Medical Recorder</h3>
-      <p><strong>Organization:</strong> TheApexQ</p>
-
+      <h3>Medical Recorder – TheApexQ</h3>
+      <p>
+        Professional experience in medical record documentation
+        and information management.
+      </p>
       <ul>
         <li>Maintaining and updating medical records.</li>
         <li>Handling confidential information responsibly.</li>
@@ -204,16 +209,12 @@ section {
 
     <section id="projects">
       <h2>Academic Project</h2>
-
       <h3>Darshana Scholarship Management System</h3>
-
       <p>
         An academic project developed to support scholarship
-        application management and tracking.
+        applications, management and tracking.
       </p>
-
-      <p><strong>Technologies:</strong></p>
-
+      <p><strong>Technologies used:</strong></p>
       <span class="skill">Next.js</span>
       <span class="skill">PostgreSQL</span>
       <span class="skill">Drizzle ORM</span>
@@ -223,7 +224,6 @@ section {
 
     <section id="skills">
       <h2>Technical Skills</h2>
-
       <span class="skill">HTML</span>
       <span class="skill">Python</span>
       <span class="skill">Java</span>
@@ -240,7 +240,6 @@ section {
 
     <section id="languages">
       <h2>Languages</h2>
-
       <p>Malayalam – Fluent</p>
       <p>English – Working proficiency</p>
       <p>Japanese – Not yet studied</p>
@@ -248,7 +247,6 @@ section {
 
     <section id="contact">
       <h2>Contact Me</h2>
-
       <p>
         I welcome opportunities to connect with employers
         and professionals.
